@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Checked"><style>@keyframes slide{to{transform:translateX(-1200px)}}
+@keyframes back{from{transform:translateX(-1200px)}to{transform:none}}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes ring{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.7);opacity:0}}
+.a{animation:slide 14s linear infinite}.b{animation:back 20s linear infinite}.c{animation:slide 9s linear infinite}
+.t{animation:tw 3s ease-in-out infinite}.p,.r{transform-box:fill-box;transform-origin:center}
+.p{animation:pulse 2.4s ease-in-out infinite}.r{animation:ring 2.4s ease-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.r{opacity:0}}</style><circle class="r" cx="24" cy="24" r="13" fill="#2da44e"/><circle cx="24" cy="24" r="14" fill="#2da44e"/><path d="M17.5 24.5l4.5 4.5 9-9.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>

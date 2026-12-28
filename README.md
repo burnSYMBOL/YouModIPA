@@ -1,11 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,25:ff4400,50:ff0000,75:cc0000,100:8800ff&height=220&section=header&text=YouModIPA+YTKACEIPA&fontSize=78&fontColor=ffffff&fontAlignY=38&desc=✦%20The%20Ultimate%20YouTube%20IPA%20Builder%20✦&descAlignY=60&descSize=22&animation=fadeIn" width="100%"/>
+<img src="assets/header.svg" alt="YouModIPA + YTKACEIPA: The Ultimate YouTube IPA Builder" width="100%"/>
 🦖 A powerful GitHub Actions workflow that builds a fully-tweaked YouTube IPA — powered by YouMod/YTKACE and a suite of the best community tweaks, all in one click 🦕
+
+<img src="assets/check.svg" alt="" width="28" align="center"/> <b>Last checked: December 28, 2026</b><br/>
+<sub>All tweaks listed below <a href="https://github.com/burnSYMBOL/YouModIPA/actions/runs/52293344862/job/161722027634">built successfully</a> from their latest source. This covers the tweak build, not the finished app on a device.</sub>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8800ff,50:4400ff,100:0044ff&height=80&section=header&reversal=true" width="100%"/>
+<img src="assets/about.svg" alt="" width="100%"/>
  💫🛸 What Is YouModIPA (YTKACEIPA)?
  <br>
 </br>
@@ -14,7 +17,7 @@
 
 The centerpiece is **YouMod** or **YTKACE** a custom tweak built and maintained right here. Around it, a handpicked collection of the best community-built tweaks are bundled together to create the ultimate YouTube client.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ccff,50:00ffaa,100:00ff44&height=80&section=header&reversal=true" width="100%"/>
+<img src="assets/tweaks.svg" alt="" width="100%"/>
  ✨ Included Tweaks
 
 | Tweak | Description | Default |
@@ -41,7 +44,7 @@ The centerpiece is **YouMod** or **YTKACE** a custom tweak built and maintained 
 | 🎵 **YouChooseQuality** | Per-video quality selector | ✅ On |
 | 👑 **YouPro** | Optional premium UI layer | 🟦 Optional |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff44,50:aaff00,100:ffcc00&height=80&section=footer" width="100%"/>
+<img src="assets/how.svg" alt="" width="100%"/>
  🏗️ How It Works
 
 ```
@@ -58,7 +61,7 @@ The centerpiece is **YouMod** or **YTKACE** a custom tweak built and maintained 
 
 The entire pipeline runs on **macOS** runners, uses **Theos** for tweak compilation, and **cyan (pyzule-rw)** for IPA injection. Smart caching ensures previously-built tweaks are reused, keeping build times fast.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4400,50:ff0080,100:cc00ff&height=80&section=footer" width="100%"/>
+<img src="assets/usage.svg" alt="" width="100%"/>
 
  ▶️ Usage
 
@@ -85,7 +88,7 @@ The entire pipeline runs on **macOS** runners, uses **Theos** for tweak compilat
 6. Find your IPA in **Releases** as a **Draft Release**
 7. Download and sideload with [Sideloadly](https://sideloadly.io), [AltStore](https://altstore.io), or your preferred tool
    
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0099ff,50:00ddcc,100:00ff88&height=80&section=header&reversal=true" width="100%"/>
+<img src="assets/files.svg" alt="" width="100%"/>
  🔧 Workflow Files
 
 ```
@@ -99,7 +102,7 @@ The entire pipeline runs on **macOS** runners, uses **Theos** for tweak compilat
 
 **`_build_tweaks.yml`** — The heavy lifter. Installs Theos, clones and compiles every tweak from source, then uploads the built `.deb` files as artifacts.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffee00,50:ff9900,100:ff3300&height=80&section=header&reversal=true" width="100%"/>
+<img src="assets/local.svg" alt="" width="100%"/>
  🛠️ Building YouMod Locally
 
 YouMod is built with [Theos](https://theos.dev). To build locally:
@@ -116,7 +119,7 @@ make clean package DEBUG=0 FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
 
 The compiled `.deb` will be in `packages/`.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8800ff,25:ff00cc,50:ff0055,75:ff6600,100:ffcc00&height=80&section=header&reversal=true" width="100%"/>
+<img src="assets/credits.svg" alt="" width="100%"/>
  💎 Credits & Acknowledgements
 
 <div align="center">
@@ -160,9 +163,9 @@ A massive, heartfelt shoutout to **[@mrdrvt99](https://github.com/mrdrvt99)** �
 | YouTubeHeader | [@PoomSmart](https://github.com/PoomSmart) | [YouTubeHeader](https://github.com/PoomSmart/YouTubeHeader) |
 | YTVideoOverlay | [@PoomSmart](https://github.com/PoomSmart) | [YTVideoOverlay](https://github.com/PoomSmart/YTVideoOverlay) |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0055,50:aa0088,100:550099&height=80&section=header&reversal=true" width="100%"/>
+<img src="assets/disclaimer.svg" alt="" width="100%"/>
  ⚠️ Disclaimer
 
 This project is intended for **personal use only**. Use at your own risk.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:550099,25:8800cc,50:cc0099,75:ff0055,100:ff4400&height=130&section=footer&animation=fadeIn" width="100%"/>
+<img src="assets/footer.svg" alt="" width="100%"/>
